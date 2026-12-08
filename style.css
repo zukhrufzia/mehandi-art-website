@@ -1,4 +1,5 @@
 
+/* ===== General Styling ===== */
 * {
     margin: 0;
     padding: 0;
@@ -7,48 +8,62 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 80px;
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: Georgia, serif;
     text-align: center;
-    background-color: #fff8f5;
-    color: #493735;
-    line-height: 1.6;
+    background: #f8f6ed;
+    color: #403d2d;
+    line-height: 1.7;
 }
 
-/* Navigation */
+/* ===== Navigation ===== */
 nav {
-    padding: 18px;
-    background-color: white;
+    padding: 20px;
+    background: #fffdf7;
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: center;
+    gap: 38px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
 }
 
 nav a {
     text-decoration: none;
-    margin: 0 15px;
-    color: #493735;
+    color: #454936;
     font-weight: bold;
-    transition: color 0.3s;
+    font-size: 16px;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #a65d59;
+    color: #a58a45;
 }
 
-/* Hero Section */
+/* ===== Hero Section ===== */
 header {
-    padding: 110px 20px;
-    background: linear-gradient(135deg, #f6e4df, #fdf4ec);
+    min-height: 520px;
+    padding: 120px 20px;
+    background:
+        linear-gradient(rgba(35,42,27,0.58), rgba(35,42,27,0.58)),
+        linear-gradient(135deg, #69704d, #a69b72);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
 }
 
 header h1 {
-    font-size: 48px;
-    margin-bottom: 15px;
-    color: #713f3b;
+    font-size: 52px;
+    margin-bottom: 18px;
+    color: #fffdf4;
 }
 
 header p {
@@ -59,148 +74,169 @@ header p {
 header a,
 #contact a {
     display: inline-block;
-    padding: 13px 28px;
-    background-color: #8b5e5e;
+    padding: 14px 30px;
+    background: #a58a45;
     color: white;
     text-decoration: none;
-    border-radius: 30px;
+    border-radius: 4px;
     font-weight: bold;
     transition: 0.3s;
 }
 
 header a:hover,
 #contact a:hover {
-    background-color: #633e3e;
+    background: #75602d;
     transform: translateY(-3px);
 }
 
-/* Services */
-#services {
-    padding: 70px 20px;
+/* ===== Common Sections ===== */
+section {
+    padding: 80px 25px;
 }
 
-#services h2,
-#gallery h2,
-#contact h2 {
-    font-size: 34px;
+section h2 {
+    font-size: 36px;
     margin-bottom: 35px;
-    color: #713f3b;
+    color: #454936;
 }
 
-#services div {
+/* ===== Services ===== */
+#services {
+    background: #f8f6ed;
+}
+
+#services > div {
     display: inline-block;
-    width: 260px;
-    min-height: 160px;
+    vertical-align: top;
+    width: 270px;
+    min-height: 175px;
     margin: 12px;
     padding: 30px 20px;
-    background-color: white;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-    transition: transform 0.3s;
+    background: #fffdf7;
+    border: 1px solid #e5dfc9;
+    border-radius: 8px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    transition: 0.3s;
 }
 
-#services div:hover {
+#services > div:hover {
     transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.10);
 }
 
 #services h3 {
-    font-size: 21px;
+    font-size: 22px;
     margin-bottom: 12px;
-    color: #8b5e5e;
+    color: #8b7136;
 }
 
-/* Gallery */
+#services p {
+    color: #686653;
+}
+
+/* ===== Gallery ===== */
 #gallery {
-    padding: 70px 20px;
-    background-color: #f8eeea;
+    background: #eae8da;
 }
 
 .gallery {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 20px;
+    gap: 25px;
     flex-wrap: wrap;
 }
 
 .gallery img {
-    width: 250px;
-    height: 300px;
+    width: 270px;
+    height: 330px;
     object-fit: cover;
-    border-radius: 15px;
-    transition: transform 0.3s;
+    border-radius: 8px;
+    border: 5px solid #fffdf7;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.10);
+    transition: 0.3s;
 }
 
 .gallery img:hover {
     transform: scale(1.04);
 }
 
-/* Contact */
+/* ===== Contact ===== */
 #contact {
-    padding: 70px 20px;
-    margin: 30px 15px;
-    background-color: white;
-    border-radius: 15px;
+    background: #fffdf7;
+    margin: 35px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
 }
 
 #contact p {
     font-size: 17px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
-#contact a {
-    margin-top: 20px;
-}
-
-/* Footer */
+/* ===== Footer ===== */
 footer {
-    background-color: #8b5e5e;
+    background: #454936;
     color: white;
-    padding: 22px;
+    padding: 25px;
 }
 
 footer p {
     font-size: 14px;
 }
 
-/* Mobile Responsive */
+/* ===== Responsive Design ===== */
 @media (max-width: 600px) {
 
     nav {
-        padding: 12px 5px;
+        gap: 15px;
+        padding: 15px 8px;
+        flex-wrap: wrap;
     }
 
     nav a {
-        display: inline-block;
-        margin: 5px 7px;
         font-size: 13px;
     }
 
     header {
-        padding: 80px 15px;
+        min-height: 430px;
+        padding: 80px 18px;
     }
 
     header h1 {
-        font-size: 34px;
+        font-size: 35px;
     }
 
     header p {
         font-size: 16px;
     }
 
-    #services h2,
-    #gallery h2,
-    #contact h2 {
-        font-size: 28px;
+    section {
+        padding: 60px 15px;
     }
 
-    #services div {
+    section h2 {
+        font-size: 29px;
+    }
+
+    #services > div {
         width: 90%;
+        max-width: 340px;
         margin: 10px auto;
+    }
+
+    .gallery {
+        flex-direction: column;
     }
 
     .gallery img {
         width: 90%;
-        height: 280px;
+        max-width: 350px;
+        height: 300px;
+    }
+
+    #contact {
+        margin: 20px 10px;
+        padding: 55px 15px;
     }
 }
